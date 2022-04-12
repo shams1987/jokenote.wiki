@@ -9,5 +9,4 @@ Jokenote is a loose clone of Evernote, where users can keep track of their jokes
 * List jokes according to rating
 * Search (Bonus)
 * Reminders (Bonus)
-* Tags (Bonus)
 
