@@ -23,9 +23,9 @@ As a current logged-in user...
 * U: I want to be able to update the profile details if I change my mind on name, email or password. 
 * D: I want to be able to delete my account if I no longer want to be a standup comedian.
 
-# Homepage
+# Rating
 As a current logged-in user...
-* R: I want to be able to see my top rated or lowest rated jokes so I can check what works and what do not work.
+* R: I want to be able to see my top rated or lowest rated jokes on Homepage so I can check what works and what do not work.
 
 # Bonus
 As a current logged-in user...
