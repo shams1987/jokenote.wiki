@@ -2,5 +2,6 @@
 
 https://dbdiagram.io/d/625507b72514c9790312eb0d
 
-<img width="955" alt="jokes_db_schema" src="https://user-images.githubusercontent.com/45487472/162884575-37bbf0ee-d209-41d4-aa88-f0b062adfa1c.png">
+
+<img width="854" alt="bd_schema" src="https://user-images.githubusercontent.com/45487472/163065927-f6b257e3-b4eb-48e4-977c-ddf4709a263d.png">
 
