@@ -1,7 +1,7 @@
 # Subjects
-<img width="1302" alt="Subjects" src="https://user-images.githubusercontent.com/45487472/163007472-4e2b1820-f1e9-4fe8-8b26-af63bbcc8f41.png">
+<img width="1065" alt="subjects" src="https://user-images.githubusercontent.com/45487472/163311905-4211d8d4-3779-4639-b7e6-a43fd3a6c221.png">
 
 
 # Jokes
-<img width="1216" alt="jokes" src="https://user-images.githubusercontent.com/45487472/163007787-2f52b1de-3ff9-42b5-a24a-a144bed77483.png">
+<img width="1064" alt="jokes" src="https://user-images.githubusercontent.com/45487472/163311918-dd0a10f6-0df8-45a0-87aa-662d23e282d7.png">
 
