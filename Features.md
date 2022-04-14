@@ -5,7 +5,7 @@ Jokenote is a loose clone of Evernote, where users can keep track of their jokes
 * Create, Read, Update, Delete. 
   * jokes
   * subjects
-* Read, Update, Delete Profile. 
+* Read, Update Profile. 
 * List jokes according to rating
 * Search (Bonus)
 * Reminders (Bonus)
